@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Soal Online IPA Kelas 6</title>
+  <style>
+    :root {
+      --bg: #ecfdf5;
+      --card: #ffffff;
+      --border: #a7f3d0;
+      --border-strong: #6ee7b7;
+      --text: #064e3b;
+      --muted: #3f6b62;
+      --primary: #059669;
+      --primary-hover: #047857;
+      --primary-soft: #ecfdf5;
+      --cyan: #0891b2;
+      --success: #16a34a;
+      --success-soft: #dcfce7;
+      --error: #dc2626;
+      --error-soft: #fee2e2;
+      --warning: #d97706;
+      --warning-soft: #fef3c7;
+      --radius: 18px;
+      --shadow: 0 4px 16px rgba(5, 150, 105, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(16, 185, 129, 0.22) 0%, transparent 44%),
+        radial-gradient(circle at 88% 86%, rgba(6, 182, 212, 0.2) 0%, transparent 45%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23059669' stroke-width='1.5' opacity='0.14'%3E%3Cg transform='translate(28 28)'%3E%3Cellipse rx='14' ry='5.5' transform='rotate(30)'/%3E%3Cellipse rx='14' ry='5.5' transform='rotate(-30)'/%3E%3Cellipse rx='14' ry='5.5' transform='rotate(90)'/%3E%3Ccircle r='2.5' fill='%230891b2' stroke='none'/%3E%3C/g%3E%3Cg transform='translate(88 86)'%3E%3Cpath d='M-5 -12 L5 -12 M-3 -12 L-3 -4 L-11 10 Q-12 13 -9 13 L9 13 Q12 13 11 10 L3 -4 L3 -12'/%3E%3Cline x1='-7' y1='6' x2='7' y2='6' stroke='%230891b2'/%3E%3Ccircle cx='-2' cy='9' r='1.3' fill='%23059669' stroke='none'/%3E%3Ccircle cx='3' cy='10' r='1.1' fill='%230891b2' stroke='none'/%3E%3C/g%3E%3Cpath d='M84 20 Q95 16 98 28 Q87 32 84 20 Z' fill='%2310b981' fill-opacity='0.25'/%3E%3Ccircle cx='24' cy='92' r='2.5' fill='%230891b2' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 16px 14px 32px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.97);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card-sci::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, #10b981, #06b6d4, #059669, #34d399);
+    }
+
+    .card-sci {
+      padding-top: 20px;
+    }
+
+    .sci-banner {
+      width: 100%;
+      background: linear-gradient(135deg, #d1fae5 0%, #cffafe 55%, #ecfdf5 100%);
+      border: 1.5px solid #a7f3d0;
+      border-radius: 14px;
+      padding: 10px 12px 6px;
+      margin-bottom: 4px;
+    }
+
+    .sci-banner svg {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .row-between {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--border);
+    }
+
+    .badge-neutral {
+      background: #f0fdfa;
+      color: var(--muted);
+      border-color: transparent;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.25;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    p { margin: 0; }
+    .muted { color: var(--muted); }
+    .text-sm { font-size: 14px; }
+    .text-xs { font-size: 13px; }
+    .text-center { text-align: center; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--card);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 12px 16px;
+      min-height: 48px;
+      border-radius: 13px;
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.12s ease, border-color 0.12s ease;
+      text-decoration: none;
+    }
+
+    .btn:active:not(:disabled) { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #059669, #0891b2);
+      border-color: #059669;
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(5, 150, 105, 0.26);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: linear-gradient(135deg, #047857, #0e7490);
+    }
+
+    .btn-finish {
+      background: linear-gradient(135deg, #0891b2, #0369a1);
+      border-color: #0e7490;
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(8, 145, 178, 0.25);
+    }
+
+    .btn-sm {
+      min-height: 38px;
+      padding: 7px 12px;
+      font-size: 13px;
+      border-radius: 10px;
+    }
+
+    .btn-block { width: 100%; }
+
+    .input {
+      width: 100%;
+      font-family: inherit;
+      font-size: 16px;
+      padding: 12px 14px;
+      border: 2px solid var(--border-strong);
+      border-radius: 12px;
+      background: #ffffff;
+      color: var(--text);
+      outline: none;
+    }
+
+    .input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.16);
+    }
+
+    .input-err { border-color: var(--error); background: #fef2f2; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .card { padding: 15px; }
+      .card-sci { padding-top: 18px; }
+      h1 { font-size: 21px; }
+    }
+
+    .mini-box {
+      background: #f0fdf4;
+      border: 1.5px solid #bbf7d0;
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .mode-card {
+      text-align: center;
+      width: 100%;
+      background: #ffffff;
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      cursor: pointer;
+      font-family: inherit;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 16px;
+    }
+
+    .mode-card.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #d1fae5;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #10b981, #06b6d4, #059669);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .tab {
+      flex: 1;
+      border: 1.5px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .tab.active {
+      background: linear-gradient(135deg, #059669, #0891b2);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 14px;
+      min-height: 54px;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.12s ease, background-color 0.12s ease;
+    }
+
+    .option-btn:active { transform: scale(0.99); }
+
+    .option-btn.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .opt-letter {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 14px;
+      text-transform: uppercase;
+      flex-shrink: 0;
+      background: #d1fae5;
+      color: var(--primary);
+    }
+
+    .option-btn.selected .opt-letter {
+      background: linear-gradient(135deg, #059669, #0891b2);
+      color: #ffffff;
+    }
+
+    .box-warn {
+      background: var(--warning-soft);
+      border: 1.5px solid #fcd34d;
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .box-err {
+      background: var(--error-soft);
+      border: 1.5px solid #fca5a5;
+      border-radius: 12px;
+      padding: 10px 12px;
+      color: var(--error);
+    }
+
+    .box-ok {
+      background: var(--success-soft);
+      border: 1.5px solid #86efac;
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .map-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+
+    .map-btn {
+      height: 42px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .map-btn.done {
+      background: var(--success-soft);
+      border-color: #86efac;
+      color: var(--success);
+    }
+
+    .map-btn.current {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .prompt-text {
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.5;
+      white-space: pre-line;
+      color: var(--text);
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 4px 0;
+    }
+
+    .nav-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .fade-in {
+      animation: fadeIn 0.2s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div id="app" class="container"></div>
+
+  <script>
+    const TEACHER_NAME = 'Ibu Nining Dwiningsih, S.Ikom';
+    const TEACHER_WA_NUMBER = '6285290737070';
+    const STORAGE_KEY = 'ujian_ipa_k6_v1';
+
+    const SCIENCE_BANNER_SVG = `
+      <div class="sci-banner" aria-hidden="true">
+        <svg viewBox="0 0 440 112" xmlns="http://www.w3.org/2000/svg">
+          <!-- Dotted orbit line -->
+          <path d="M20 82 Q115 24 220 62 T420 42" fill="none" stroke="#0891b2" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="5 5"/>
+          <!-- Atom (left) -->
+          <g transform="translate(66 54)">
+            <ellipse rx="24" ry="9" fill="none" stroke="#059669" stroke-width="2" transform="rotate(30)"/>
+            <ellipse rx="24" ry="9" fill="none" stroke="#0891b2" stroke-width="2" transform="rotate(-30)"/>
+            <ellipse rx="24" ry="9" fill="none" stroke="#10b981" stroke-width="2" transform="rotate(90)"/>
+            <circle r="5" fill="#059669"/>
+          </g>
+          <!-- Heart / Peredaran Darah (center-left) -->
+          <g transform="translate(150 54)">
+            <circle r="24" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5"/>
+            <path d="M0 11 C-14 1 -16 -10 -7 -13 C-2 -14 0 -9 0 -9 C0 -9 2 -14 7 -13 C16 -10 14 1 0 11 Z" fill="#ef4444"/>
+            <polyline points="-12,0 -5,0 -2,-6 2,6 5,0 12,0" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <!-- Erlenmeyer Flask (center-right) -->
+          <g transform="translate(238 54)">
+            <circle r="24" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5"/>
+            <path d="M-6 -14 L6 -14 M-4 -14 L-4 -5 L-13 11 Q-14 14 -10 14 L10 14 Q14 14 13 11 L4 -5 L4 -14" fill="none" stroke="#0891b2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M-9 5 L9 5 L12 11 Q13 13 10 13 L-10 13 Q-13 13 -12 11 Z" fill="#10b981" opacity="0.8"/>
+            <circle cx="-3" cy="9" r="1.8" fill="#ffffff"/>
+            <circle cx="3" cy="10" r="1.3" fill="#ffffff"/>
+          </g>
+          <!-- Solar Energy & Leaf (right) -->
+          <g transform="translate(324 54)">
+            <circle r="24" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5"/>
+            <circle cx="-4" cy="-5" r="7" fill="#f59e0b"/>
+            <path d="M-4 -16 L-4 -14 M-15 -5 L-13 -5 M-12 -13 L-10 -11 M4 -13 L2 -11" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M-4 12 Q8 12 13 -2 Q1 -2 -4 12 Z" fill="#10b981"/>
+            <path d="M-4 12 Q4 5 10 0" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+          <!-- Magnifier / Microscope spark (far right) -->
+          <g transform="translate(392 52)">
+            <circle cx="-3" cy="-3" r="10" fill="#ffffff" stroke="#0891b2" stroke-width="2.4"/>
+            <line x1="4" y1="4" x2="12" y2="12" stroke="#059669" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+          <text x="220" y="102" text-anchor="middle" font-size="10" font-weight="800" letter-spacing="2.8" fill="#047857" opacity="0.85">ILMU PENGETAHUAN ALAM · SAINS</text>
+        </svg>
+      </div>
+    `;
+
+    const QUESTIONS = [
+      // BAGIAN A: PILIHAN GANDA (15 Soal)
+      {
+        id: 'A1', section: 'A', number: 1, type: 'mcq',
+        prompt: 'Gerakan jantung saat mengembang untuk memasukkan darah ke dalam ruang-ruang jantung disebut ....',
+        options: [
+          { key: 'a', text: 'kontraksi' },
+          { key: 'b', text: 'relaksasi' },
+          { key: 'c', text: 'distilasi' },
+          { key: 'd', text: 'sirkulasi' }
+        ],
+        answer: 'b'
+      },
+      {
+        id: 'A2', section: 'A', number: 2, type: 'mcq',
+        prompt: 'Bagian jantung yang berfungsi memompa darah kaya O2 ke seluruh tubuh adalah ....',
+        options: [
+          { key: 'a', text: 'serambi kanan' },
+          { key: 'b', text: 'serambi kiri' },
+          { key: 'c', text: 'bilik kanan' },
+          { key: 'd', text: 'bilik kiri' }
+        ],
+        answer: 'd'
+      },
+      {
+        id: 'A3', section: 'A', number: 3, type: 'mcq',
+        prompt: 'Pembuluh darah yang memiliki dinding tebal, kuat, dan elastis serta membawa darah keluar dari jantung disebut ....',
+        options: [
+          { key: 'a', text: 'vena' },
+          { key: 'b', text: 'kapiler' },
+          { key: 'c', text: 'arteri' },
+          { key: 'd', text: 'venula' }
+        ],
+        answer: 'c'
+      },
+      {
+        id: 'A4', section: 'A', number: 4, type: 'mcq',
+        prompt: 'Bagian darah yang berfungsi melawan dan membunuh kuman atau bibit penyakit yang masuk ke dalam tubuh adalah ....',
+        options: [
+          { key: 'a', text: 'sel darah merah' },
+          { key: 'b', text: 'sel darah putih' },
+          { key: 'c', text: 'keping darah' },
+          { key: 'd', text: 'plasma darah' }
+        ],
+        answer: 'b'
+      },
+      {
+        id: 'A5', section: 'A', number: 5, type: 'mcq',
+        prompt: 'Urutan alur peredaran darah kecil yang benar adalah ....',
+        options: [
+          { key: 'a', text: 'Bilik kiri jantung → aorta → arteri → kapiler seluruh tubuh → serambi kanan jantung' },
+          { key: 'b', text: 'Bilik kanan jantung → arteri paru-paru → paru-paru → vena paru-paru → serambi kiri jantung' },
+          { key: 'c', text: 'Serambi kanan jantung → bilik kanan jantung → aorta → paru-paru → serambi kiri jantung' },
+          { key: 'd', text: 'Serambi kiri jantung → bilik kiri jantung → arteri paru-paru → seluruh tubuh → serambi kanan jantung' }
+        ],
+        answer: 'b'
+      },
+      {
+        id: 'A6', section: 'A', number: 6, type: 'mcq',
+        prompt: 'Gangguan sistem peredaran darah yang ditandai dengan rendahnya jumlah sel darah merah atau kadar hemoglobin dalam darah adalah ....',
+        options: [
+          { key: 'a', text: 'hipertensi' },
+          { key: 'b', text: 'leukemia' },
+          { key: 'c', text: 'anemia' },
+          { key: 'd', text: 'strok' }
+        ],
+        answer: 'c'
+      },
+      {
+        id: 'A7', section: 'A', number: 7, type: 'mcq',
+        prompt: 'Salah satu upaya menjaga kesehatan organ peredaran darah adalah membatasi konsumsi makanan tinggi lemak jenuh karena kebiasaan tersebut dapat memicu ....',
+        options: [
+          { key: 'a', text: 'peningkatan kadar oksigen dalam plasma darah' },
+          { key: 'b', text: 'percepatan produksi sel darah putih' },
+          { key: 'c', text: 'penumpukan lemak di pembuluh darah dan hipertensi' },
+          { key: 'd', text: 'penurunan jumlah keping darah saat terluka' }
+        ],
+        answer: 'c'
+      },
+      {
+        id: 'A8', section: 'A', number: 8, type: 'mcq',
+        prompt: 'Contoh hasil tambang yang termasuk kelompok mineral dan logam serta digunakan untuk industri elektronik dan perhiasan adalah ....',
+        options: [
+          { key: 'a', text: 'granit, marmer, dan kapur' },
+          { key: 'b', text: 'emas, perak, dan tembaga' },
+          { key: 'c', text: 'minyak bumi dan batu bara' },
+          { key: 'd', text: 'gas alam dan pasir' }
+        ],
+        answer: 'b'
+      },
+      {
+        id: 'A9', section: 'A', number: 9, type: 'mcq',
+        prompt: 'Kunci utama agar sumber daya manusia lebih terampil dalam mengembangkan potensi daerah adalah ....',
+        options: [
+          { key: 'a', text: 'penjualan bahan mentah secara langsung' },
+          { key: 'b', text: 'pendidikan dan pelatihan' },
+          { key: 'c', text: 'pembatasan penggunaan teknologi' },
+          { key: 'd', text: 'impor barang dari luar negeri' }
+        ],
+        answer: 'b'
+      },
+      {
+        id: 'A10', section: 'A', number: 10, type: 'mcq',
+        prompt: 'Kegiatan ekonomi yang mengutamakan kreativitas, ide, dan inovasi sebagai sumber utama disebut ....',
+        options: [
+          { key: 'a', text: 'ekonomi agraris' },
+          { key: 'b', text: 'ekonomi maritim' },
+          { key: 'c', text: 'ekonomi kreatif' },
+          { key: 'd', text: 'ekonomi industri berat' }
+        ],
+        answer: 'c'
+      },
+      {
+        id: 'A11', section: 'A', number: 11, type: 'mcq',
+        prompt: 'Berikut ini yang merupakan salah satu ciri khas ekonomi kreatif adalah ....',
+        options: [
+          { key: 'a', text: 'hanya mengandalkan bahan mentah tanpa pengolahan' },
+          { key: 'b', text: 'menghindari penggunaan media sosial dalam pemasaran' },
+          { key: 'c', text: 'mengandung unsur budaya lokal seperti tradisi atau identitas daerah' },
+          { key: 'd', text: 'hanya dilakukan oleh perusahaan besar di perkotaan' }
+        ],
+        answer: 'c'
+      },
+      {
+        id: 'A12', section: 'A', number: 12, type: 'mcq',
+        prompt: 'Mengolah singkong menjadi keripik singkong merupakan contoh pemanfaatan sumber daya alam yang bertujuan untuk ....',
+        options: [
+          { key: 'a', text: 'mengurangi variasi makanan tradisional' },
+          { key: 'b', text: 'meningkatkan nilai jual dan memberikan keuntungan ekonomi' },
+          { key: 'c', text: 'menggantikan fungsi bahan bangunan dari kayu' },
+          { key: 'd', text: 'menghentikan penggunaan teknologi modern' }
+        ],
+        answer: 'b'
+      },
+      {
+        id: 'A13', section: 'A', number: 13, type: 'mcq',
+        prompt: 'Sumber daya alam yang terbentuk dari sisa-sisa makhluk hidup yang terpendam di dalam bumi selama jutaan tahun disebut ....',
+        options: [
+          { key: 'a', text: 'energi alternatif' },
+          { key: 'b', text: 'energi terbarukan' },
+          { key: 'c', text: 'energi fosil' },
+          { key: 'd', text: 'energi geotermal' }
+        ],
+        answer: 'c'
+      },
+      {
+        id: 'A14', section: 'A', number: 14, type: 'mcq',
+        prompt: 'Berdasarkan proses distilasi minyak bumi, hasil olahan yang dikumpulkan pada rentang suhu 176–232°C untuk bahan bakar pesawat terbang adalah ....',
+        options: [
+          { key: 'a', text: 'bensin' },
+          { key: 'b', text: 'nafta' },
+          { key: 'c', text: 'avtur' },
+          { key: 'd', text: 'diesel' }
+        ],
+        answer: 'c'
+      },
+      {
+        id: 'A15', section: 'A', number: 15, type: 'mcq',
+        prompt: 'Salah satu tantangan dalam pengembangan energi alternatif, seperti biomassa, adalah ....',
+        options: [
+          { key: 'a', text: 'tidak dapat digunakan di desa terpencil' },
+          { key: 'b', text: 'masih menghasilkan emisi gas rumah kaca' },
+          { key: 'c', text: 'selalu menyebabkan ketergantungan impor bahan bakar fosil' },
+          { key: 'd', text: 'ketersediaannya langsung habis dalam beberapa tahun' }
+        ],
+        answer: 'b'
+      },
+
+      // BAGIAN B: ISIAN SINGKAT (10 Soal)
+      {
+        id: 'B1', section: 'B', number: 1, type: 'fill',
+        prompt: 'Bagian jantung yang berfungsi menjaga aliran darah agar tetap searah adalah ....',
+        accepted: ['katup', 'katup jantung', 'klep', 'klep jantung']
+      },
+      {
+        id: 'B2', section: 'B', number: 2, type: 'fill',
+        prompt: 'Protein di dalam sel darah merah yang berfungsi mengangkut oksigen dan memberi warna merah pada darah adalah ....',
+        accepted: ['hemoglobin', 'hb']
+      },
+      {
+        id: 'B3', section: 'B', number: 3, type: 'fill',
+        prompt: 'Komponen darah yang berperan dalam proses pembekuan darah untuk menutup luka adalah ....',
+        accepted: ['keping darah', 'trombosit', 'keping darah trombosit', 'keping-keping darah']
+      },
+      {
+        id: 'B4', section: 'B', number: 4, type: 'fill',
+        prompt: 'Alat yang digunakan untuk mengukur tekanan darah disebut ....',
+        accepted: ['tensimeter', 'sfigmomanometer', 'sphygmomanometer']
+      },
+      {
+        id: 'B5', section: 'B', number: 5, type: 'fill',
+        prompt: 'Penyakit kanker darah yang ditandai dengan produksi sel darah putih berlebihan di sumsum tulang adalah ....',
+        accepted: ['leukemia', 'leukimia']
+      },
+      {
+        id: 'B6', section: 'B', number: 6, type: 'fill',
+        prompt: 'Aliran darah yang membawa darah dari jantung menuju paru-paru lalu kembali lagi ke jantung disebut peredaran darah ....',
+        accepted: ['kecil', 'peredaran darah kecil']
+      },
+      {
+        id: 'B7', section: 'B', number: 7, type: 'fill',
+        prompt: 'Kayu pohon jati yang kuat dan awet sering dimanfaatkan manusia untuk membuat ....',
+        accepted: ['furnitur dan hiasan ukiran', 'furnitur', 'furniture', 'mebel', 'perabotan', 'perabotan rumah tangga', 'perabot', 'hiasan ukiran', 'ukiran', 'meja dan kursi', 'kursi dan meja', 'lemari']
+      },
+      {
+        id: 'B8', section: 'B', number: 8, type: 'fill',
+        prompt: 'Untuk mengurangi penggunaan energi fosil pada alat elektronik, kita harus mematikan alat elektronik jika ....',
+        accepted: ['tidak digunakan', 'tidak dipakai', 'sudah tidak digunakan', 'sudah tidak dipakai', 'sedang tidak digunakan', 'sedang tidak dipakai', 'selesai digunakan', 'selesai dipakai']
+      },
+      {
+        id: 'B9', section: 'B', number: 9, type: 'fill',
+        prompt: 'Alat yang digunakan untuk mengubah cahaya matahari langsung menjadi listrik pada energi surya adalah ....',
+        accepted: ['panel surya', 'fotovoltaik', 'pv', 'sel surya', 'solar panel', 'solar cell', 'panel surya fotovoltaik']
+      },
+      {
+        id: 'B10', section: 'B', number: 10, type: 'fill',
+        prompt: 'Energi alternatif yang berasal dari bahan organik berupa limbah tanaman, hewan ternak, atau kotoran manusia disebut energi ....',
+        accepted: ['biomassa', 'biogas', 'energi biomassa']
+      }
+    ];
+
+    const SECTION_INFO = {
+      A: { title: 'Bagian A · Pilihan Ganda', icon: '🔬' },
+      B: { title: 'Bagian B · Isian Singkat', icon: '🧪' }
+    };
+
+    let state = {
+      screen: 'welcome',
+      studentName: '',
+      studentClass: '',
+      formError: '',
+      currentIndex: 0,
+      answers: {},
+      showMap: false,
+      showFinishModal: false
+    };
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) state = Object.assign({}, state, JSON.parse(saved));
+      } catch (e) {}
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function normalizeText(str) {
+      return String(str || '')
+        .toLowerCase()
+        .trim()
+        .replace(/[.,!?;:'"()]/g, '')
+        .replace(/\s+/g, ' ');
+    }
+
+    function isFillCorrect(q, userVal) {
+      const norm = normalizeText(userVal);
+      if (!norm) return false;
+      return q.accepted.some(acc => normalizeText(acc) === norm);
+    }
+
+    function isAnswered(q) {
+      const v = state.answers[q.id];
+      return v !== undefined && String(v).trim().length > 0;
+    }
+
+    function countAnswered() {
+      return QUESTIONS.filter(isAnswered).length;
+    }
+
+    function computeScores() {
+      const mcqQs = QUESTIONS.filter(q => q.type === 'mcq');
+      const fillQs = QUESTIONS.filter(q => q.type === 'fill');
+
+      let mcqCorrect = 0;
+      mcqQs.forEach(q => { if (state.answers[q.id] === q.answer) mcqCorrect++; });
+
+      let fillCorrect = 0;
+      fillQs.forEach(q => { if (isFillCorrect(q, state.answers[q.id])) fillCorrect++; });
+
+      const total = mcqQs.length + fillQs.length; // 25
+      const totalCorrect = mcqCorrect + fillCorrect;
+      const score = Math.round((totalCorrect / total) * 100);
+
+      return {
+        mcqCorrect, mcqTotal: mcqQs.length,
+        fillCorrect, fillTotal: fillQs.length,
+        totalCorrect, total, score
+      };
+    }
+
+    function buildWrongDetail() {
+      const wrongList = [];
+      QUESTIONS.forEach(q => {
+        if (q.type === 'mcq') {
+          const u = state.answers[q.id] || '-';
+          if (u !== q.answer) wrongList.push(`A${q.number}(${u})`);
+        } else if (q.type === 'fill') {
+          const u = (state.answers[q.id] || '-').trim();
+          if (!isFillCorrect(q, u)) wrongList.push(`B${q.number}(${u || '-'})`);
+        }
+      });
+      return wrongList.length ? wrongList.join(', ') : 'Tidak ada (Semua benar!)';
+    }
+
+    function buildWhatsAppUrl() {
+      const s = computeScores();
+      const nama = state.studentName || 'Siswa Kelas 6';
+      const kelas = state.studentClass || '-';
+      let msg = `*HASIL UJIAN IPA KELAS 6*\n`;
+      msg += `Kepada: ${TEACHER_NAME}\n`;
+      msg += `Nama  : ${nama}\n`;
+      msg += `Kelas : ${kelas}\n\n`;
+      msg += `• Bagian A (Pilihan Ganda): ${s.mcqCorrect}/${s.mcqTotal} benar\n`;
+      msg += `• Bagian B (Isian Singkat): ${s.fillCorrect}/${s.fillTotal} benar\n`;
+      msg += `• *Nilai Akhir: ${s.score} / 100*\n`;
+      msg += `• Detail Salah: ${buildWrongDetail()}`;
+      return `https://wa.me/${TEACHER_WA_NUMBER}?text=` + encodeURIComponent(msg);
+    }
+
+    // ---------------- RENDER: WELCOME ----------------
+    function renderWelcome() {
+      const answeredCount = countAnswered();
+      const hasProgress = answeredCount > 0;
+
+      return `
+        <div class="stack fade-in">
+          <div class="card card-sci text-center stack">
+            ${SCIENCE_BANNER_SVG}
+            <div><span class="badge">🔬 IPA · Kelas 6 SD</span></div>
+            <h1>Soal Online Ilmu Pengetahuan Alam</h1>
+            <p class="muted text-sm">
+              Kerjakan seluruh soal dengan teliti dan jujur. Setelah selesai, kirim hasilmu langsung ke WhatsApp <strong>${TEACHER_NAME}</strong>.
+            </p>
+            <div class="grid-2" style="text-align:left; margin-top:4px;">
+              <div class="mini-box">
+                <div style="font-weight:800; font-size:14px;">🔬 Bagian A</div>
+                <div class="muted text-xs">15 Soal Pilihan Ganda</div>
+              </div>
+              <div class="mini-box">
+                <div style="font-weight:800; font-size:14px;">🧪 Bagian B</div>
+                <div class="muted text-xs">10 Soal Isian Singkat</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card stack">
+            <div class="stack" style="gap:6px;">
+              <label for="nameInput" style="font-weight:700; font-size:14px;">
+                Nama Lengkap Siswa <span style="color:var(--error);">*</span>
+              </label>
+              <input
+                id="nameInput"
+                class="input ${state.formError && !state.studentName ? 'input-err' : ''}"
+                type="text"
+                placeholder="Tulis nama lengkapmu di sini..."
+                value="${escapeHtml(state.studentName)}"
+                oninput="state.studentName = this.value;"
+              />
+            </div>
+
+            <div class="stack" style="gap:8px;">
+              <div style="font-weight:700; font-size:14px;">
+                Pilih Kelas <span style="color:var(--error);">*</span>
+              </div>
+              <div class="nav-bar">
+                <button
+                  type="button"
+                  onclick="selectClass('6A')"
+                  class="mode-card ${state.studentClass === '6A' ? 'active' : ''}"
+                >
+                  🏫 Kelas 6A ${state.studentClass === '6A' ? '✓' : ''}
+                </button>
+                <button
+                  type="button"
+                  onclick="selectClass('6B')"
+                  class="mode-card ${state.studentClass === '6B' ? 'active' : ''}"
+                >
+                  🏫 Kelas 6B ${state.studentClass === '6B' ? '✓' : ''}
+                </button>
+              </div>
+            </div>
+
+            ${state.formError ? `<div class="box-err text-xs" style="font-weight:700;">⚠️ ${escapeHtml(state.formError)}</div>` : ''}
+
+            <div class="stack" style="gap:8px; margin-top:4px;">
+              <button type="button" onclick="startQuiz()" class="btn btn-primary btn-block">
+                ${hasProgress ? `Lanjutkan Mengerjakan (${answeredCount}/${QUESTIONS.length}) 🚀` : 'Mulai Mengerjakan Sekarang 🚀'}
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // ---------------- RENDER: QUIZ (MODE UJIAN) ----------------
+    function renderQuiz() {
+      const q = QUESTIONS[state.currentIndex];
+      const sec = SECTION_INFO[q.section];
+      const answeredCount = countAnswered();
+      const progressPct = Math.round((answeredCount / QUESTIONS.length) * 100);
+      const currentVal = state.answers[q.id] || '';
+
+      const sectionStarts = { A: 0, B: 15 };
+      const sectionTabs = ['A', 'B'].map(s => {
+        const secQs = QUESTIONS.filter(x => x.section === s);
+        const secDone = secQs.filter(isAnswered).length;
+        return `
+          <button type="button" onclick="goToQuestion(${sectionStarts[s]})" class="tab ${q.section === s ? 'active' : ''}">
+            ${SECTION_INFO[s].icon} Bag. ${s} (${secDone}/${secQs.length})
+          </button>
+        `;
+      }).join('');
+
+      let bodyHtml = '';
+
+      if (q.type === 'mcq') {
+        bodyHtml = `<div class="stack" style="gap:10px; margin-top:12px;">` +
+          q.options.map(opt => {
+            const selected = currentVal === opt.key;
+            return `
+              <button type="button" onclick="selectMcq('${q.id}','${opt.key}')" class="option-btn ${selected ? 'selected' : ''}">
+                <span class="opt-letter">${opt.key}</span>
+                <span>${escapeHtml(opt.text)}</span>
+              </button>
+            `;
+          }).join('') + `</div>`;
+      } else {
+        bodyHtml = `
+          <div class="stack" style="gap:8px; margin-top:12px;">
+            <label for="fillInput" class="text-xs muted" style="font-weight:700;">
+              Ketik jawaban singkatmu pada kotak di bawah ini:
+            </label>
+            <input
+              id="fillInput"
+              type="text"
+              class="input"
+              value="${escapeHtml(currentVal)}"
+              placeholder="Tulis jawabanmu di sini..."
+              oninput="updateTextAnswer('${q.id}', this.value)"
+            />
+          </div>
+        `;
+      }
+
+      const mapHtml = state.showMap ? `
+        <div class="card stack fade-in">
+          <div class="row-between">
+            <strong class="text-sm">🗺️ Peta Soal (Tap nomor untuk lompat)</strong>
+            <button type="button" onclick="toggleMap()" class="btn btn-sm">Tutup ✕</button>
+          </div>
+          ${['A', 'B'].map(s => {
+            const items = QUESTIONS.map((item, idx) => ({ item, idx })).filter(x => x.item.section === s);
+            return `
+              <div class="stack" style="gap:6px;">
+                <div class="text-xs muted" style="font-weight:700;">${SECTION_INFO[s].title}</div>
+                <div class="map-grid">
+                  ${items.map(({ item, idx }) => {
+                    const cls = idx === state.currentIndex ? 'current' : isAnswered(item) ? 'done' : '';
+                    return `<button type="button" onclick="goToQuestion(${idx}); toggleMap();" class="map-btn ${cls}">${item.number}</button>`;
+                  }).join('')}
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      ` : '';
+
+      const isFirst = state.currentIndex === 0;
+      const isLast = state.currentIndex === QUESTIONS.length - 1;
+
+      return `
+        <div class="stack">
+          <!-- Top Bar -->
+          <div class="card stack" style="gap:10px; padding:14px;">
+            <div class="row-between">
+              <div class="row" style="gap:8px;">
+                <strong class="text-sm">👤 ${escapeHtml(state.studentName || 'Siswa')} · Kelas ${escapeHtml(state.studentClass || '')}</strong>
+              </div>
+              <div class="row" style="gap:6px;">
+                <button type="button" onclick="toggleMap()" class="btn btn-sm">🗺️ ${answeredCount}/${QUESTIONS.length}</button>
+                <button type="button" onclick="confirmFinish()" class="btn btn-sm btn-finish">Selesai ✓</button>
+              </div>
+            </div>
+
+            <div class="stack" style="gap:4px;">
+              <div class="progress-track">
+                <div class="progress-fill" style="width:${progressPct}%"></div>
+              </div>
+              <div class="row-between text-xs muted">
+                <span>Soal ${state.currentIndex + 1} dari ${QUESTIONS.length}</span>
+                <span>${answeredCount} terjawab (${progressPct}%)</span>
+              </div>
+            </div>
+
+            <div class="tabs">${sectionTabs}</div>
+          </div>
+
+          ${mapHtml}
+
+          <!-- Question Card -->
+          <div class="card card-sci fade-in">
+            <div class="row-between" style="margin-bottom:10px;">
+              <span class="badge">${sec.icon} ${sec.title}</span>
+              <span class="badge badge-neutral">No. ${q.number}</span>
+            </div>
+            <div class="divider"></div>
+            <div class="prompt-text" style="margin-top:12px;">${escapeHtml(q.prompt)}</div>
+            ${bodyHtml}
+          </div>
+
+          ${state.showFinishModal ? `
+            <div class="card box-warn stack text-center fade-in">
+              <div style="font-weight:800; font-size:16px;">🤔 Yakin ingin menyelesaikan ujian?</div>
+              <p class="text-sm">
+                ${QUESTIONS.length - answeredCount > 0
+                  ? `Masih ada <strong>${QUESTIONS.length - answeredCount} soal</strong> yang belum dijawab. `
+                  : ''}
+                Setelah selesai, jawaban <strong>tidak dapat diubah lagi</strong>.
+              </p>
+              <div class="nav-bar">
+                <button type="button" onclick="closeFinishModal()" class="btn">Cek Lagi</button>
+                <button type="button" onclick="finishNow()" class="btn btn-finish">Ya, Selesai ✓</button>
+              </div>
+            </div>
+          ` : ''}
+
+          <!-- Bottom Navigation -->
+          <div class="nav-bar">
+            <button type="button" onclick="prevQuestion()" ${isFirst ? 'disabled' : ''} class="btn">
+              ⬅️ Sebelumnya
+            </button>
+            ${isLast ? `
+              <button type="button" onclick="confirmFinish()" class="btn btn-finish">
+                Selesai Ujian ✓
+              </button>
+            ` : `
+              <button type="button" onclick="nextQuestion()" class="btn btn-primary">
+                Selanjutnya ➡️
+              </button>
+            `}
+          </div>
+        </div>
+      `;
+    }
+
+    // ---------------- RENDER: FINISH SCREEN (LOCKED, DIRECT WHATSAPP) ----------------
+    function renderResults() {
+      const answeredCount = countAnswered();
+      return `
+        <div class="stack fade-in">
+          <div class="card card-sci text-center stack">
+            ${SCIENCE_BANNER_SVG}
+            <div style="font-size:42px; line-height:1;">🧬</div>
+            <h1>Ujian Selesai!</h1>
+            <p class="text-sm muted">
+              Terima kasih, <strong>${escapeHtml(state.studentName)}</strong> (<strong>Kelas ${escapeHtml(state.studentClass)}</strong>).<br />
+              Kamu telah menjawab <strong>${answeredCount} dari ${QUESTIONS.length} soal</strong> dan jawabanmu sudah dikunci.
+            </p>
+            <div class="box-ok text-sm">
+              Klik tombol hijau di bawah ini untuk langsung mengirim hasil ujianmu ke WhatsApp <strong>${TEACHER_NAME}</strong>!
+            </div>
+            <div class="stack" style="gap:10px; margin-top:4px;">
+              <a
+                href="${buildWhatsAppUrl()}"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-block"
+                style="background:#16a34a; border-color:#16a34a; color:#ffffff; box-shadow:0 3px 10px rgba(22,163,74,0.25);"
+              >
+                📲 Kirim Hasil ke WA ${TEACHER_NAME}
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // ---------------- ACTIONS ----------------
+    function selectClass(cls) {
+      const el = document.getElementById('nameInput');
+      if (el) state.studentName = el.value;
+      state.studentClass = cls;
+      state.formError = '';
+      saveState(); render();
+    }
+
+    function startQuiz() {
+      const el = document.getElementById('nameInput');
+      if (el) state.studentName = el.value.trim();
+      if (!state.studentName && !state.studentClass) {
+        state.formError = 'Tolong isi Nama Lengkap dan pilih Kelas (6A atau 6B) terlebih dahulu ya!';
+        render(); return;
+      }
+      if (!state.studentName) {
+        state.formError = 'Tolong isi Nama Lengkap terlebih dahulu ya!';
+        render(); return;
+      }
+      if (!state.studentClass) {
+        state.formError = 'Tolong pilih Kelas 6A atau 6B terlebih dahulu ya!';
+        render(); return;
+      }
+      state.formError = '';
+      state.screen = 'quiz';
+      saveState(); render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function selectMcq(qid, key) {
+      state.answers[qid] = key;
+      saveState(); render();
+    }
+
+    function updateTextAnswer(qid, val) {
+      state.answers[qid] = val;
+      saveState();
+    }
+
+    function toggleMap() { state.showMap = !state.showMap; render(); }
+
+    function goToQuestion(idx) {
+      state.currentIndex = Math.max(0, Math.min(QUESTIONS.length - 1, idx));
+      state.showFinishModal = false;
+      saveState(); render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function prevQuestion() { if (state.currentIndex > 0) goToQuestion(state.currentIndex - 1); }
+    function nextQuestion() { if (state.currentIndex < QUESTIONS.length - 1) goToQuestion(state.currentIndex + 1); }
+
+    function confirmFinish() {
+      state.showFinishModal = true;
+      render();
+    }
+
+    function closeFinishModal() { state.showFinishModal = false; render(); }
+
+    function finishNow() {
+      state.showFinishModal = false;
+      state.showMap = false;
+      state.screen = 'results';
+      saveState(); render();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function render() {
+      const app = document.getElementById('app');
+      if (state.screen === 'welcome') app.innerHTML = renderWelcome();
+      else if (state.screen === 'quiz') app.innerHTML = renderQuiz();
+      else app.innerHTML = renderResults();
+    }
+
+    loadState();
+    render();
+  </script>
+</body>
+</html>
